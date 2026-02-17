@@ -1,0 +1,13 @@
+[package]
+name = "sallocator"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+libc = "0.2.182"
+tikv-jemalloc-ctl = { version = "0.6.1", features = ["stats"] }
+tikv-jemallocator = "0.6.1"
+
+[dependencies.tikv-jemalloc-sys]
+version = "0.6.1"
+features = ["stats"]
